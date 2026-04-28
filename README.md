@@ -1,1 +1,2 @@
-# CastilleProject_3
+1. Compress Images
+Cite AI
